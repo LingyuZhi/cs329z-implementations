@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.lm_cache/
+.DS_Store
+hw1/data/emails/emails.jsonl
